@@ -41,4 +41,4 @@ Welcome to the rsahana.github.io wiki!
 
 
 
-[BUSINESS CASES](https://github.com/01fe23bcs138/rsahana.github.io.wiki.git)
+[BUSINESS CASES](https://github.com/01fe23bcs138/rsahana.github.io/wiki/Business-Cases)
